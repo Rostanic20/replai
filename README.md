@@ -4,8 +4,6 @@
 
 > ⚠️ **Early alpha (v0.1).** The capture engine and local viewer work today. Replay and run-diffing are next on the roadmap.
 
-<!-- TODO: drop a GIF of the timeline view here — this is the most important part of the README. -->
-
 ## Why
 
 When an AI agent does the wrong thing, you're usually staring at a wall of logs trying to reconstruct what happened. Production observability platforms exist, but they're heavy — dashboards, servers, accounts — built for *monitoring at scale*, not for the moment you're on your laptop going *"wait, why did it call that tool?"*
